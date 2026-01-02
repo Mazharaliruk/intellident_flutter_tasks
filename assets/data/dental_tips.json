@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Brush Twice Daily",
+    "description": "Brush your teeth at least twice a day for two minutes using fluoride toothpaste.",
+    "icon": "🪥",
+    "category": "Daily Care",
+    "details": "Brushing twice daily helps remove plaque and bacteria that can cause cavities and gum disease. Use a soft-bristled toothbrush and replace it every 3-4 months."
+  },
+  {
+    "id": 2,
+    "title": "Floss Daily",
+    "description": "Flossing removes food particles and plaque from between teeth where your toothbrush can't reach.",
+    "icon": "🦷",
+    "category": "Daily Care",
+    "details": "Flossing once a day, preferably before bedtime, helps prevent cavities and gum disease by cleaning areas between teeth and under the gum line."
+  },
+  {
+    "id": 3,
+    "title": "Regular Dental Checkups",
+    "description": "Visit your dentist every six months for professional cleaning and examination.",
+    "icon": "👨‍⚕️",
+    "category": "Professional Care",
+    "details": "Regular dental visits help detect problems early, prevent serious issues, and maintain overall oral health. Professional cleanings remove tartar that regular brushing can't."
+  },
+  {
+    "id": 4,
+    "title": "Limit Sugar Intake",
+    "description": "Reduce consumption of sugary foods and drinks to prevent tooth decay.",
+    "icon": "🍭",
+    "category": "Diet",
+    "details": "Bacteria in your mouth feed on sugar and produce acid that erodes tooth enamel. Limit sugary snacks and drinks, especially between meals."
+  },
+  {
+    "id": 5,
+    "title": "Use Mouthwash",
+    "description": "Rinse with an antimicrobial mouthwash to reduce bacteria and freshen breath.",
+    "icon": "🧪",
+    "category": "Daily Care",
+    "details": "Mouthwash can reach areas that brushing and flossing might miss. Choose an alcohol-free mouthwash with fluoride for best results."
+  },
+  {
+    "id": 6,
+    "title": "Stay Hydrated",
+    "description": "Drink plenty of water throughout the day to wash away food particles and bacteria.",
+    "icon": "💧",
+    "category": "Diet",
+    "details": "Water helps produce saliva, which naturally cleans teeth and neutralizes acids. Drinking water after meals helps rinse away food particles."
+  },
+  {
+    "id": 7,
+    "title": "Protect Your Teeth",
+    "description": "Use a mouthguard during sports and avoid using teeth as tools.",
+    "icon": "🛡️",
+    "category": "Protection",
+    "details": "Wearing a mouthguard during contact sports prevents dental injuries. Never use your teeth to open packages or bottles as this can cause chips and cracks."
+  },
+  {
+    "id": 8,
+    "title": "Replace Your Toothbrush",
+    "description": "Change your toothbrush every 3-4 months or when bristles become frayed.",
+    "icon": "🔄",
+    "category": "Tools",
+    "details": "Worn toothbrush bristles are less effective at cleaning teeth. Replace your toothbrush after illness to avoid reinfection."
+  },
+  {
+    "id": 9,
+    "title": "Clean Your Tongue",
+    "description": "Brush or scrape your tongue daily to remove bacteria and prevent bad breath.",
+    "icon": "👅",
+    "category": "Daily Care",
+    "details": "Your tongue harbors bacteria that can cause bad breath and oral health issues. Clean it gently each time you brush your teeth."
+  },
+  {
+    "id": 10,
+    "title": "Eat Tooth-Healthy Foods",
+    "description": "Include calcium-rich foods, crunchy vegetables, and dairy products in your diet.",
+    "icon": "🥕",
+    "category": "Diet",
+    "details": "Foods like cheese, yogurt, leafy greens, and crunchy vegetables help strengthen teeth and stimulate saliva production, naturally cleaning your mouth."
+  }
+]
